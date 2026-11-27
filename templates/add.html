@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>New announcement</h3>
+<form method="post" class="col-md-8">
+  <input class="form-control mb-2" name="title" placeholder="Title" required>
+  <input class="form-control mb-2" name="course" placeholder="Course (e.g. CET322)">
+  <textarea class="form-control mb-2" name="body" rows="5" placeholder="Announcement" required></textarea>
+  <button class="btn btn-success">Post</button>
+  <a class="btn btn-secondary" href="/">Cancel</a>
+</form>
+{% endblock %}
